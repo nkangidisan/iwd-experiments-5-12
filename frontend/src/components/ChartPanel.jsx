@@ -1,10 +1,13 @@
 import {
   Chart as ChartJS, CategoryScale, LinearScale, PointElement, ArcElement,
   LineElement, BarElement, Tooltip, Legend, Title, Filler,
+  BarController, LineController, DoughnutController,
 } from 'chart.js';
 import { Line, Bar, Doughnut } from 'react-chartjs-2';
 
-ChartJS.register(CategoryScale, LinearScale, PointElement, ArcElement, LineElement, BarElement, Tooltip, Legend, Title, Filler);
+// the mixed bar + line chart needs both controllers registered, or the production build drops them
+ChartJS.register(CategoryScale, LinearScale, PointElement, ArcElement, LineElement, BarElement, Tooltip, Legend, Title, Filler,
+  BarController, LineController, DoughnutController);
 
 ChartJS.defaults.font.family = "'Segoe UI', Roboto, Arial, sans-serif";
 ChartJS.defaults.color = '#475569';
