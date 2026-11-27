@@ -1,0 +1,10 @@
+*.pyc
+.env
+.ghconfig/
+.venv/
+.vercel/
+__pycache__/
+dist/
+node_modules/
+publish_log.txt
+push_log.txt
